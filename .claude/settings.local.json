@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: 할일 관리 앱 프로젝트\n\n- HTML 기본 구조 및 UI 레이아웃\n- CSS 스타일링 (반응형 디자인)\n- JavaScript 할일 추가/삭제/토글 기능\n- LocalStorage 데이터 영구 저장\n- 유틸리티 함수 (날짜 포맷, 유효성 검증)\n- JSDoc 주석 추가\n- .gitignore 설정\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git checkout:*)",
+      "Bash(npm test:*)"
+    ],
+    "deny": [],
+    "ask": []
+  },
+  "enabledMcpjsonServers": [
+    "github"
+  ],
+  "enableAllProjectMcpServers": true
+}
